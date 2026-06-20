@@ -1,5 +1,5 @@
 // API client for Camera Film backend authentication
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'https://camera-film-backend-production.up.railway.app/api';
 
 // Store token in localStorage
 const getToken = () => localStorage.getItem('access_token');
